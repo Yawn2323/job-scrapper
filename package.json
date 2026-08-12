@@ -1,0 +1,12 @@
+{
+  "name": "angular-job-hunter",
+  "private": true,
+  "workspaces": ["server", "web"],
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c auto \"npm run dev -w server\" \"npm run start -w web\"",
+    "build": "npm run build -w server && npm run build -w web"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
